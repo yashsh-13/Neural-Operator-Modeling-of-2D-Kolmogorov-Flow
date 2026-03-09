@@ -1,0 +1,52 @@
+_wandb:
+    value:
+        cli_version: 0.23.1
+        code_path: code/task3.py
+        e:
+            xb77yv1uc37e92vjluiwv5iemyn978ck:
+                codePath: task3.py
+                codePathLocal: task3.py
+                cpu_count: 8
+                cpu_count_logical: 12
+                cudaVersion: "12.9"
+                disk:
+                    /:
+                        total: "510892437504"
+                        used: "386779947008"
+                email: yashshrivastava9a@gmail.com
+                executable: C:\Users\yashy\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe
+                gpu: NVIDIA GeForce RTX 4050 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 2560
+                      memoryTotal: "6439305216"
+                      name: NVIDIA GeForce RTX 4050 Laptop GPU
+                      uuid: GPU-9cc7668e-2bff-ff29-3df3-3e2ef176efc4
+                host: YashShrivastava
+                memory:
+                    total: "16802910208"
+                os: Windows-11-10.0.26200-SP0
+                program: c:\Users\yashy\OneDrive\Skill Development\intern task\task3.py
+                python: CPython 3.12.10
+                root: C:\Users\yashy\OneDrive\Skill Development\intern task
+                startedAt: "2025-12-15T09:16:26.534047Z"
+                writerId: xb77yv1uc37e92vjluiwv5iemyn978ck
+        m: []
+        python_version: 3.12.10
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 13
+                - 16
+            "4": 3.12.10
+            "5": 0.23.1
+            "8":
+                - 3
+            "12": 0.23.1
+            "13": windows-amd64
+project_name:
+    value: toytask wandb

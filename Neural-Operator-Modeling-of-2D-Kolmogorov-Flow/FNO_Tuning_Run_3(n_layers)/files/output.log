@@ -1,0 +1,23 @@
+Using device: cuda
+FNO Parameter Count: 34655810
+Epoch 1: Train MSE=0.0224, Test MSE=0.00967, Test RelL2=2.33548
+Epoch 2: Train MSE=0.00499, Test MSE=0.01008, Test RelL2=2.51612
+Epoch 3: Train MSE=0.00454, Test MSE=0.00831, Test RelL2=1.99315
+Epoch 4: Train MSE=0.00413, Test MSE=0.00768, Test RelL2=1.89421
+Epoch 5: Train MSE=0.00366, Test MSE=0.0075, Test RelL2=1.85236
+Epoch 6: Train MSE=0.00345, Test MSE=0.0077, Test RelL2=1.95176
+Epoch 7: Train MSE=0.0032, Test MSE=0.00691, Test RelL2=1.70015
+Epoch 8: Train MSE=0.00292, Test MSE=0.00686, Test RelL2=1.62719
+Epoch 9: Train MSE=0.00267, Test MSE=0.00781, Test RelL2=1.94087
+Epoch 10: Train MSE=0.00256, Test MSE=0.00634, Test RelL2=1.51836
+Epoch 11: Train MSE=0.00249, Test MSE=0.00721, Test RelL2=1.81781
+Epoch 12: Train MSE=0.00226, Test MSE=0.00649, Test RelL2=1.42529
+Epoch 13: Train MSE=0.0021, Test MSE=0.0072, Test RelL2=1.80619
+Epoch 14: Train MSE=0.0019, Test MSE=0.00596, Test RelL2=1.35552
+Epoch 15: Train MSE=0.00195, Test MSE=0.00603, Test RelL2=1.35719
+Epoch 16: Train MSE=0.00221, Test MSE=0.00622, Test RelL2=1.45374
+Epoch 17: Train MSE=0.00183, Test MSE=0.00652, Test RelL2=1.46218
+Epoch 18: Train MSE=0.00182, Test MSE=0.00603, Test RelL2=1.3432
+Epoch 19: Train MSE=0.00169, Test MSE=0.0059, Test RelL2=1.27848
+Epoch 20: Train MSE=0.00158, Test MSE=0.00653, Test RelL2=1.49433
+Tuning_3 completed.

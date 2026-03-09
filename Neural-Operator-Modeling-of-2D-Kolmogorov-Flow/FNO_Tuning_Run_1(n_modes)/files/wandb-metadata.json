@@ -1,0 +1,36 @@
+{
+  "os":  "Windows-11-10.0.26200-SP0",
+  "python":  "CPython 3.12.10",
+  "startedAt":  "2025-12-15T16:50:49.372878Z",
+  "program":  "c:\\Users\\yashy\\OneDrive\\Skill Development\\intern task\\task4.py",
+  "codePath":  "task4.py",
+  "codePathLocal":  "task4.py",
+  "email":  "yashshrivastava9a@gmail.com",
+  "root":  "C:\\Users\\yashy\\OneDrive\\Skill Development\\intern task",
+  "host":  "YashShrivastava",
+  "executable":  "C:\\Users\\yashy\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\python.exe",
+  "cpu_count":  8,
+  "cpu_count_logical":  12,
+  "gpu":  "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "510892437504",
+      "used":  "386991063040"
+    }
+  },
+  "memory":  {
+    "total":  "16802910208"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "memoryTotal":  "6439305216",
+      "cudaCores":  2560,
+      "architecture":  "Ada",
+      "uuid":  "GPU-9cc7668e-2bff-ff29-3df3-3e2ef176efc4"
+    }
+  ],
+  "cudaVersion":  "12.9",
+  "writerId":  "nknpdt3u9cxizp57jn3ij40a0srnr0po"
+}
